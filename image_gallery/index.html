@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Visual Gallery</h1>
+<p class="subtitle">Dark • Minimal • Modern</p>
+
+<div class="filters">
+  <button data-filter="all" class="active">All</button>
+  <button data-filter="nature">Nature</button>
+  <button data-filter="architecture">Designs</button>
+  <button data-filter="city">City</button>
+  <button data-filter="technology">Technology</button>
+</div>
+
+
+<div class="gallery">
+  
+  <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" data-category="nature">
+  <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" data-category="nature">
+  <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" data-category="nature">
+
+  <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625" data-category="architecture">
+  <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d" data-category="architecture">
+  <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e" data-category="architecture">
+
+
+  <img src="https://images.unsplash.com/photo-1494526585095-c41746248156" data-category="city">
+  <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df" data-category="city">
+  <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b" data-category="city">
+
+  
+  <img src="https://images.unsplash.com/photo-1518770660439-4636190af475" data-category="technology">
+  <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" data-category="technology">
+  <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" data-category="technology">
+</div>
+
+
+<div class="lightbox" id="lightbox">
+  <span class="close">&times;</span>
+  <button class="nav prev">❮</button>
+  <img id="lightbox-img">
+  <button class="nav next">❯</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
